@@ -67,7 +67,6 @@ status: 🔍 Actively looking for AWS / Cloud / DevOps opportunities
 ✅ VPC — Virtual Private Cloud & Subnetting
 ✅ Route 53 — DNS & routing
 ✅ CloudWatch — Monitoring & logging
-✅ Lambda — Serverless functions (learning)
 ✅ Terraform (HCL) — Infrastructure as Code
 ✅ Linux Administration — User mgmt, cron jobs, networking
 ✅ Bash / Shell Scripting — Automation & system tasks
